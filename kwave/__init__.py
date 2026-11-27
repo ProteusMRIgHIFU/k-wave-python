@@ -15,8 +15,8 @@ from urllib.request import urlretrieve
 __version__ = "0.6.3rc1"
 
 # Constants and Configurations
-URL_BASE = "https://github.com/waltsims/"
-BINARY_VERSION = "v1.4.2"
+URL_BASE = "https://github.com/ProteusMRIgHIFU/"  # TEMP: MLX test, do not commit
+BINARY_VERSION = "v1.4.3-mlx-test"  # TEMP: MLX test, do not commit
 # Single unified release hosts every platform binary + Windows runtime DLL
 # (consolidated from 5 mirror repos in v1.4.2; see kspacefirstorder-unified#13).
 # One version pin, one set of assets, one source-tree SHA. CUDA binary covers
